@@ -1,0 +1,8 @@
+{
+  "name": "More Than Just Friends",
+  "description": "A cinematic friendship-to-love Valentine's Day story and February 14 proposal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
